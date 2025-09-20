@@ -1,0 +1,10 @@
+1.generate the infinite loop using for
+---lst[1]
+   for i in lst:
+   print("Appending, i)
+   lst.append(i)
+print(lst)
+2. imp or me--
+agar syntax error aayega toh us me code run he nahi hoga. 
+not even a line will run, all will be error
+######## jab error aata hai toh uske bad me kuch execution he nahi hoga.#######

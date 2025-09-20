@@ -1,0 +1,100 @@
+OOPS: we deal with class and object.
+
+what is __init__? it is a constructer
+-to initialize instance variable
+-kab call hota hai= jab object create hoat ahi tab
+-it is a dunder method or magic method
+-self keyword is reserved argument hai
+
+** jaha jaha self keyword hai woh instance method hai.
+
+variables--
+   -instance
+   -class level or static method
+
+methods--
+    -instance method
+    -class method
+    -static method
+
+1. Instance method:
+-it is for to declare/access/update/delete instance variable
+-overall instance method is used for dealing with instance variable
+-self keyword is reserved
+-how to call
+    -outside the class-- using reference variable s1
+      s1.set_name(), s1.get_details()
+    -inside the class-- using self in a instance method
+      self.test_m1()
+
+2. Class method:
+-it is for to declare/access/update/delete class level variable
+-cls is reserved
+-use @classmethod decorator
+-how to call
+    -outside the class-- using class name
+      print(classname.college_name), classname.college_address = "Pune"
+    -inside the class-- using cls in classmethod
+      cls.test_class_method_m1()
+
+3. Static method:
+- No reserved argument
+- Decorator would be there @ststicmethod== which is not mandatory
+- We don't need to create an object & don't need to define instance.
+  hence, we use static method
+- we have no problem in executing the static method,
+  both inside and outside the class
+
+#######################
+
+1. Class level variable
+-attached to class, common for all the instance
+-where to declare/access/delete/update
+    -inside the class
+     -class method --using cls
+        -ex.print(cls.college_name), cls.college_name = "New college name", del cls.college_name, cls.college_name = value
+    -outside the class --using classname
+        -ex.print(Student.college_name), Student.college_name = "New name", del Student.college_name, Student.new_attr = value
+
+
+
+2. Instance variable:
+-attached to instance, seperate copy for each instance
+-where to declare/access/delete/update
+    -inside the class
+     -instance method --using self
+        -ex.print(self.name), self.name = "New name", del self.name, self.new_attr = value
+    -outside the class --using reference variable like s1
+        -ex.print(s1.name), s1.name = "New name", del s1.name, s1.new_attr = value
+
+#########################
+
+#class ka name use kar ke humne variable access kiya = class level/static variable
+
+#class level variable jo hai vo sab ke liye= same
+#instance leevel hai= alag alag copy banegi
+
+oops has 4 pillars:
+1. inheritnce
+2.polymorphism
+3.abstraction
+4.encapsulation
+
+1. inheritnce 
+--has more 5 types in it.
+--- single, multilevel, multiple(mp), hierarchical, hybrid
+
+--- does python support multiple inheritnce?-- yes it does
+then what is the algorithem--mro(method resolution order)
+
+---what is diamond method = can be seen in multiple inheritance
+# pyhon 2 me aata tha ye problem. python3 me fix kiya hai ye
+
+---super keyword jo hai parent ka method call karta hai 
+super is a temporary object.
+---by default constructer call hoga jab object create karte ho.
+--- and we explicitly call an object using its object name
+
+
+
+
